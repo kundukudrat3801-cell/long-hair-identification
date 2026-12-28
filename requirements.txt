@@ -1,0 +1,5 @@
+# Versions aligned with the Kaggle notebook environment.
+tensorflow==2.21.0
+gradio==6.30.0
+numpy
+Pillow
