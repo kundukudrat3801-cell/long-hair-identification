@@ -1,0 +1,5 @@
+AGE AND GENDER MODEL RESULTS
+============================
+Age MAE: 9.53 years
+Gender Accuracy: 83.77%
+Test Images: 3556

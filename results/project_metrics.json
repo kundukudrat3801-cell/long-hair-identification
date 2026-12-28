@@ -1,0 +1,9 @@
+{
+    "age_gender_test_accuracy": 83.77,
+    "age_gender_test_mae_years": 9.53,
+    "hair_initial_test_accuracy": 81.33,
+    "hair_finetuned_test_accuracy": 86.67,
+    "hair_training_images": 350,
+    "hair_validation_images": 75,
+    "hair_test_images": 75
+}
