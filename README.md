@@ -1,5 +1,15 @@
 # Long Hair Identification: Real-Time Age and Gender Detector
 
+
+## 🚀 Live Demo
+
+Try the deployed application here:
+
+👉 [Launch AI Age, Gender & Hair Detector](https://long-hair-identification-zhesqcomv5fn893eykhy8z.streamlit.app/)
+
+**Note:** The application is hosted on Streamlit Community Cloud. It may take a few moments to wake up after inactivity.
+
+
 ## Project Overview
 
 This project is a deep learning application developed using Python,
