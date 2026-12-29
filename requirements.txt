@@ -1,5 +1,5 @@
-# Versions aligned with the Kaggle notebook environment.
+
+streamlit==1.66.0
 tensorflow==2.21.0
-gradio==6.30.0
-numpy
+numpy==2.1.3
 Pillow
