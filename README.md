@@ -88,4 +88,4 @@ The temporary Gradio public link is not a permanent deployment.
 
 ## Author
 
-Kudrat Kundu
+Kudrat 
