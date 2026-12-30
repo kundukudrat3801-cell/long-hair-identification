@@ -48,6 +48,7 @@ does not determine a person's actual gender identity.
 - Matplotlib
 - Scikit-learn
 - Gradio
+- Streamlit
 
 ## Model Performance
 
@@ -84,7 +85,7 @@ of 500 images.
 The Gradio interface was tested successfully with image upload
 and webcam capture in the Kaggle environment.
 
-The temporary Gradio public link is not a permanent deployment.
+The permanent public link using streamlit was deployed.
 
 ## Author
 
